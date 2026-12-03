@@ -135,7 +135,7 @@ export interface PluginPlayers {
   unmute(playerId: string): boolean;
 }
 
-export type Weather = 'clear' | 'rain' | 'storm' | 'fog' | 'snow' | 'blizzard' | 'sandstorm' | 'smog';
+export type Weather = 'clear' | 'rain' | 'storm' | 'fog' | 'snow' | 'blizzard' | 'sandstorm' | 'smog' | 'leaffall';
 export type Block = 'air' | 'grass' | 'dirt' | 'stone' | 'earth' | 'wood' | 'ironVein' | 'copperVein' | 'silverVein' | 'adamantVein' | 'water' | 'ice';
 
 export interface PluginWorlds {

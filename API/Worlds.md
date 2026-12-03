@@ -31,6 +31,6 @@ if (player?.world) for (let y = 10; y < 14; y++) game.worlds.setBlock(player.wor
 
 ## Sky
 
-**weather(world, weather, minutes)**: `weather` is `clear`, `rain`, `storm`, `fog`, `snow`, `blizzard`, `sandstorm` or `smog`, set for `minutes` (or, with none, until it's set again); `null` gives the world back to its biome's own weather. Any world, open or not. `false` for a world id or weather that isn't one. Caves have no weather.
+**weather(world, weather, minutes)**: `weather` is `clear`, `rain`, `storm`, `fog`, `snow`, `blizzard`, `sandstorm`, `smog` or `leaffall`, set for `minutes` (or, with none, until it's set again); `null` gives the world back to its biome's own weather. Any world, open or not. `false` for a world id or weather that isn't one. Caves have no weather.
 
 **setHour(hour)**: moves the clock every world's time of day is read off, so it reads `hour` (0 to 24, decimals allowed) now. It's kept through restarts, as an admin's `time` is.
