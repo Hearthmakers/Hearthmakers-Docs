@@ -53,7 +53,7 @@ game.on('enterWorld', (event) => {
 - **worldEntered**, **worldLeft**: moving from one world to another tells `worldLeft` (the old one) then `worldEntered` (the new one). `world` is a world's id (see [[Types]]).
 - **craft**: `recipe` is the recipe's id, `times` how many it was made at once.
 - **levelUp**: `level` is the new level (a big gain may jump several). Told whenever experience takes a character up: earned in play, given by an admin in the panel, or by a plugin ([[Players]]' `experience`); not for a level an admin sets by hand. `player` is `null` only for a character with no account left.
-- **mobSlain**: `mob` is the mob's kind (as `game.game.mobs()` lists them); `at` the cell it was slain on; `player` whoever struck the last blow, or `null` when a colonist or a pet did.
+- **mobSlain**: `mob` is the mob's kind (as `game.game.mobs()` lists them); `at` the cell it was slain on; `player` whoever struck the last blow (a pioneer's pet striking for its pioneer), or `null` when a colonist or a colonist's pet did.
 - **harvest**: told when a player (not a colonist) fells a tree, breaks a rock, picks a plant or works a resource node. `items` is what went into the bag (`[{ item, count }]`), so nothing is told when the bag took nothing.
 - **death**: told as the pioneer goes down, before it rises.
 
