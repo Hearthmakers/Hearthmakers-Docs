@@ -24,7 +24,7 @@ Nothing of a plugin ever goes to the players' games. What players see of it is w
 | [[plugin.json]] | The plugin's card: id, name, version, its code's file, its settings |
 | [[Setup]] | The setup function, `game.plugin`, `game.server`, `game.game`, logging, failures |
 | [[Events]] | `game.on`: what the game tells a plugin, and the two events it can cancel |
-| [[Commands]] | `game.command`: commands typed in the chat and in the server's console |
+| [[Commands]] | `game.command`, `game.permission` and `game.hasPermission`: chat and console commands, and role permissions |
 | [[Chat]] | `game.chat`: lines to one player, to everyone, and announcements |
 | [[Players]] | `game.players`: finding players, items, experience, moving them, kicks and mutes |
 | [[Worlds]] | `game.worlds`: open worlds, blocks, mobs, weather and the hour |
